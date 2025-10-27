@@ -1,9 +1,9 @@
-import { dueñosModel } from './dueños/dueñosModel';
+import { duenosModel } from './duenos/duenosModel';
 import { mascotasModel } from './mascotas/mascotasModel';
 import { turnosModel } from './turnos/turnosModel';
 
 // Datos de Dueños
-export const dueñosIniciales: dueñosModel[] = [
+export const dueñosIniciales: duenosModel[] = [
     { id: 'd1', nombre: 'Juan Pérez', numero_telefono: 1123456781, direccion: 'Av. Siempre Viva 123', deuda: '0' },
     { id: 'd2', nombre: 'María Gómez', numero_telefono: 1123456782, direccion: 'Calle Falsa 456', deuda: '50' },
     { id: 'd3', nombre: 'Pedro López', numero_telefono: 1123456783, direccion: 'Belgrano 789', deuda: '0' },

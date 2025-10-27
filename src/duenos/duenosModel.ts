@@ -1,4 +1,4 @@
-export class dueñosModel {
+export class duenosModel {
     id: String;
     nombre: String;
     numero_telefono: Number;

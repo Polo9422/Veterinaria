@@ -28,12 +28,24 @@ export const mascotasIniciales: mascotasModel[] = [
 
 // Datos de Turnos
 export const turnosIniciales: turnosModel[] = [
-    { mascotaId: 'm1', fecha: new Date('2025-11-01T10:00:00'), situacion: 'Consulta general' },
-    { mascotaId: 'm2', fecha: new Date('2025-11-02T15:00:00'), situacion: 'Vacuna' },
-    { mascotaId: 'm3', fecha: new Date('2025-11-03T09:00:00'), situacion: 'Revisión lesión' },
-    { mascotaId: 'm4', fecha: new Date('2025-11-04T14:00:00'), situacion: 'Control antiparásitos' },
-    { mascotaId: 'm5', fecha: new Date('2025-11-05T11:30:00'), situacion: 'Chequeo general' },
-    { mascotaId: 'm6', fecha: new Date('2025-11-06T16:00:00'), situacion: 'Vacunación' },
-    { mascotaId: 'm7', fecha: new Date('2025-11-07T12:00:00'), situacion: 'Limpieza dental' },
-    { mascotaId: 'm8', fecha: new Date('2025-11-08T17:00:00'), situacion: 'Consulta nutricional' }
+    { duenoId: 'm1', fecha: new Date('2025-11-01T10:00:00'), situacion: ['Consulta general'] },
+    { duenoId: 'm2', fecha: new Date('2025-11-02T15:00:00'), situacion: ['Vacuna'] },
+    { duenoId: 'm3', fecha: new Date('2025-11-03T09:00:00'), situacion: ['Revisión lesión'] },
+    { duenoId: 'm4', fecha: new Date('2025-11-04T14:00:00'), situacion: ['Control antiparásitos'] },
+    { duenoId: 'm5', fecha: new Date('2025-11-05T11:30:00'), situacion: ['Chequeo general'] },
+    { duenoId: 'm6', fecha: new Date('2025-11-06T16:00:00'), situacion: ['Vacunación'] },
+    { duenoId: 'm7', fecha: new Date('2025-11-07T12:00:00'), situacion: ['Limpieza dental'] },
+    { duenoId: 'm8', fecha: new Date('2025-11-08T17:00:00'), situacion: ['Consulta nutricional'] }
+];
+
+// Datos de DVT (Diagnóstico, Vacuna, Tratamiento)
+export const dvtIniciales = [
+    { duenoId: 'd1', diagnostico: 'Gripe leve', vacuna: 'Gripe', tratamiento: 'Reposo', fecha: new Date('2025-10-20') },
+    { duenoId: 'd2', diagnostico: 'Vacunado', vacuna: 'Rabia', tratamiento: 'Ninguno', fecha: new Date('2025-09-15') },
+    { duenoId: 'd3', diagnostico: 'Esguince', vacuna: 'Tétanos', tratamiento: 'Reposo', fecha: new Date('2025-08-10') },
+    { duenoId: 'd4', diagnostico: 'Parásitos', vacuna: 'Desparasitante', tratamiento: 'Medicamento', fecha: new Date('2025-07-05') },
+    { duenoId: 'd5', diagnostico: 'Chequeo general', vacuna: 'Rabia', tratamiento: 'Ninguno', fecha: new Date('2025-06-01') },
+    { duenoId: 'd6', diagnostico: 'Vacuna pendiente', vacuna: 'Gripe', tratamiento: 'Vacunación', fecha: new Date('2025-05-20') },
+    { duenoId: 'd7', diagnostico: 'Problema dental', vacuna: 'Rabia', tratamiento: 'Limpieza dental', fecha: new Date('2025-04-15') },
+    { duenoId: 'd8', diagnostico: 'Sobrepeso', vacuna: 'Gripe', tratamiento: 'Dieta', fecha: new Date('2025-03-10') }
 ];

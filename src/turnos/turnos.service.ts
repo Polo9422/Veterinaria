@@ -10,17 +10,17 @@ export class TurnosService {
     return this.turnos;
   }
   obtenerPorId(id: string) {
-    return this.turnos.find(turno => turno.mascotaId === id);
+    return this.turnos.find(turno => turno.duenoId === id);
   }
   eliminar(id: string) {
-    const index = this.turnos.findIndex(turno => turno.mascotaId === id);
+    const index = this.turnos.findIndex(turno => turno.duenoId === id);
     if (index !== -1) {
       this.turnos.splice(index, 1);
     }
     return { mensaje: 'Turno eliminado' };
   }
   modificar(id: string, modificarDatos: any) {
-    const turno = this.turnos.find(turno => turno.mascotaId === id);
+    const turno = this.turnos.find(turno => turno.duenoId === id);
     if (turno) {
       Object.assign(turno, modificarDatos);
     }
@@ -28,7 +28,7 @@ export class TurnosService {
   }
   registrarTurno(turno: turnosModel) {
     let newTurno = {
-      "mascotaId": turno.mascotaId,
+      "duenoId": turno.duenoId,
       "fecha": turno.fecha,
       "situacion": turno.situacion,
     };

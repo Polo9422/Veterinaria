@@ -46,8 +46,29 @@ Inicializo con: npm run start:dev
 }
 
 
+**dvt**
+
+- Registrar ()
+- Consultar 
+- Modificar
+- Borrar 
+
+- dvtModel: {
+    id: Number,
+    diagnostico: String,
+    vacuna: String,
+    Tratamiento: String,
+    Fecha: Date,
+}
+**Historial Medico**
+
+- Se consulta por main si se puede /historial/mastocaNombre 
+- Hacerlo sin hacer carpeta aparte 
+
 - Comandos nest 
 nest new nombre-de-proyecto
 para generar controladores y servicios:
 nest generate controller nombre-de-controlador
 nest generate service nombre-de-servicio
+
+- El hisotrial se puede consultar de

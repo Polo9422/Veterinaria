@@ -7,10 +7,12 @@ import { DuenosController } from './duenos/duenos.controller';
 import { DuenosService } from './duenos/duenos.service';
 import { TurnosController } from './turnos/turnos.controller';
 import { TurnosService } from './turnos/turnos.service';
+import { DvtController } from './dvt/dvt.controller';
+import { DvtService } from './dvt/dvt.service';
 
 @Module({
   imports: [],
-  controllers: [AppController, MascotasController, DuenosController, TurnosController],
-  providers: [AppService, MascotasService, DuenosService, TurnosService],
+  controllers: [AppController, MascotasController, DuenosController, TurnosController, DvtController],
+  providers: [AppService, MascotasService, DuenosService, TurnosService, DvtService],
 })
 export class AppModule {}

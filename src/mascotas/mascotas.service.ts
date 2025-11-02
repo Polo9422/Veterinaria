@@ -34,9 +34,11 @@ export class MascotasService {
       "diagnostico": mascota.diagnostico,
       "vacunas": mascota.vacunas,
       "tratamiento": mascota.tratamiento,
-      "turno": mascota.turno
+      "turno": mascota.turno,
+      "duenoId": mascota.duenoId
     }
     this.mascotas.push(newMascota);
     return newMascota;
   }
+  
 }

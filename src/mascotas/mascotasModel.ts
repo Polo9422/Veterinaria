@@ -5,4 +5,5 @@ export class mascotasModel {
     vacunas: String[];
     tratamiento: String;
     turno: [];
+    duenoId: String;
 }

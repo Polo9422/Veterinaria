@@ -2,6 +2,7 @@ export class turnosModel {
     duenoId: String;
     fecha: Date;
     situacion: String[]; // lo que hay que hacerle
+    id: string;
 }
 
 /**     { mascotaId: 'm1', 

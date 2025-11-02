@@ -1,4 +1,4 @@
-import { Body, Controller, Get, Post } from '@nestjs/common';
+import { Body, Controller, Get, Param, Post, Put } from '@nestjs/common';
 import { dvtModel } from './dvtModel';
 import { DvtService } from './dvt.service';
 
@@ -6,12 +6,21 @@ import { DvtService } from './dvt.service';
 export class DvtController {
    constructor(private readonly dvtService: DvtService) {}
 
-   @Post()
+   @Post('registrar')
    registrarDvt(@Body() dvt: dvtModel) {
-       return this.dvtService.registrarDvt(dvt);
+         return this.dvtService.registrarDvt(dvt);
    }
    @Get()
    listarDvts() {
        return this.dvtService.listarDvt();
    }
+   @Get('historial/:id') // Endpoint para obtener el historial por dueñoId
+   obtenerHistorial(@Param('id') id: any) {
+       return this.dvtService.obtenerHistorial(id);
+   }    
+   @Put(':id')
+   modificar(@Param('id') id: string, @Body() modificarDatos: any) {
+       return this.dvtService.modificar(id, modificarDatos);
+   }
+
 }

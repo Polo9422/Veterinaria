@@ -1,5 +1,5 @@
 export class dvtModel {
-    duenoId: number;
+    duenoId: string;
     diagnostico: string;
     vacuna: string;
     tratamiento: string;

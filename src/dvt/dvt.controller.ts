@@ -1,4 +1,4 @@
-import { Body, Controller, Get, Param, Post, Put } from '@nestjs/common';
+import { Body, Controller, Delete, Get, Param, Post, Put } from '@nestjs/common';
 import { dvtModel } from './dvtModel';
 import { DvtService } from './dvt.service';
 
@@ -14,7 +14,11 @@ export class DvtController {
    listarDvts() {
        return this.dvtService.listarDvt();
    }
-   @Get('historial/:id') // Endpoint para obtener el historial por dueñoId
+   @Delete(':id')
+    eliminar(@Param('id') id: string) {
+    return this.dvtService.eliminar(id);
+    }   
+   @Get('historial/:id') 
    obtenerHistorial(@Param('id') id: any) {
        return this.dvtService.obtenerHistorial(id);
    }    

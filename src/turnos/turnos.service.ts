@@ -21,13 +21,16 @@ export class TurnosService {
     }
     return { mensaje: 'Turno eliminado' };
   }
-  modificar(id: string, modificarDatos: any) {
-    const turno = this.turnos.find(turno => turno.duenoId === id);
-    if (turno) {
-      Object.assign(turno, modificarDatos);
-    }
-    return turno;
+modificar(id: string, modificarDatos: any) {
+  const turno = this.turnos.find(turno => turno.duenoId == id);
+  if (turno) {
+    Object.assign(turno, modificarDatos);
+    return { mensaje: 'Turno modificado', turno };
+  } else {
+    return { mensaje: 'Turno no encontrado', id };
   }
+}
+
   registrarTurno(turno: turnosModel) {
     let newTurno = {
       "duenoId": turno.duenoId,
@@ -57,14 +60,3 @@ turnosProximos() {
   return proximos;
 }
 }
-
-// Verificamos que exista 'situacion' y sea string
-/* const motivo = t.situacion || ''; // usa 'situacion' directamente del turno actual
-    if (typeof motivo !== 'string') return false;
-
-    const motivoLower = motivo.toLowerCase();
-    const esChequeoOVacuna =
-      motivoLower.includes('chequeo') || motivoLower.includes('vacuna');
-
-    return esFuturo && esChequeoOVacuna;
-});*/

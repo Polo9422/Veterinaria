@@ -23,7 +23,9 @@ export class DuenosService {
   }
 
   modificar(id: string, modificarDatos: any) {
-    const dueno = this.duenosIniciales.find(dueno => dueno.id === id);
+  //    console.log('ID recibido:', id);
+  //  console.log('Datos a modificar:', modificarDatos);
+    const dueno = this.duenosIniciales.find(dueno => dueno.id == id);
     if (dueno) {
       Object.assign(dueno, modificarDatos);
     }
@@ -41,13 +43,4 @@ export class DuenosService {
     this.duenosIniciales.push(newDueno);
     return newDueno;
   }
-   /*registrarDueño(dueno: duenosModel): duenosModel {
-    // Verificar si ya existe el ID
-    if (this.duenos.some((d) => d.id === dueno.id)) {
-      throw new Error('El ID ya existe');
-    }
-
-    this.duenos.push(dueno);
-    return dueno;
-  }*/
 }

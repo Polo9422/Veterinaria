@@ -16,14 +16,14 @@ export const dueñosIniciales: duenosModel[] = [
 
 // Datos de Mascotas
 export const mascotasIniciales: mascotasModel[] = [
-    { id: 'm1', duenoId: 'd1', nombre: 'Firulais', diagnostico: 'Vacunado', vacunas: ['Rabia'], tratamiento: 'Ninguno', turno: [] },
-    { id: 'm2', duenoId: 'd2', nombre: 'Michi', diagnostico: 'Gripe leve', vacunas: ['Gripe'], tratamiento: 'Reposo', turno: [] },
-    { id: 'm3', duenoId: 'd3', nombre: 'Rex', diagnostico: 'Esguince', vacunas: ['Tétanos'], tratamiento: 'Reposo', turno: [] },
-    { id: 'm4', duenoId: 'd4', nombre: 'Luna', diagnostico: 'Parásitos', vacunas: ['Desparasitante'], tratamiento: 'Medicamento', turno: [] },
-    { id: 'm5', duenoId: 'd5', nombre: 'Simba', diagnostico: 'Chequeo general', vacunas: ['Rabia'], tratamiento: 'Ninguno', turno: [] },
-    { id: 'm6', duenoId: 'd6', nombre: 'Nala', diagnostico: 'Vacuna pendiente', vacunas: ['Gripe'], tratamiento: 'Vacunación', turno: [] },
-    { id: 'm7', duenoId: 'd7', nombre: 'Max', diagnostico: 'Problema dental', vacunas: ['Rabia'], tratamiento: 'Limpieza dental', turno: [] },
-    { id: 'm8', duenoId: 'd8', nombre: 'Bella', diagnostico: 'Sobrepeso', vacunas: ['Gripe'], tratamiento: 'Dieta', turno: [] }
+    { id: 'm1', duenoId: 'd1', nombre: 'Firulais', turno: [] },
+    { id: 'm2', duenoId: 'd2', nombre: 'Michi', turno: [] },
+    { id: 'm3', duenoId: 'd3', nombre: 'Rex', turno: [] },
+    { id: 'm4', duenoId: 'd4', nombre: 'Luna', turno: [] },
+    { id: 'm5', duenoId: 'd5', nombre: 'Simba', turno: [] },
+    { id: 'm6', duenoId: 'd6', nombre: 'Nala', turno: [] },
+    { id: 'm7', duenoId: 'd7', nombre: 'Max', turno: [] },
+    { id: 'm8', duenoId: 'd8', nombre: 'Bella', turno: [] }
 ];
 
 // Datos de Turnos

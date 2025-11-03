@@ -11,7 +11,7 @@ export class MascotasService {
   }
 
   obtenerPorId(id: string) {
-    return this.mascotas.find(mascota => mascota.id === id);
+    return this.mascotas.find(mascota => mascota.id == id);
   }
   eliminar(id: string) {
     const index = this.mascotas.findIndex(mascota => mascota.id === id);
@@ -21,7 +21,7 @@ export class MascotasService {
     return { mensaje: 'Mascota eliminada' };
   }
   modificar(id: string, modificarDatos: any) {
-    const mascota = this.mascotas.find(mascota => mascota.id === id);
+    const mascota = this.mascotas.find(mascota => mascota.id == id);
     if (mascota) {
       Object.assign(mascota, modificarDatos);
     }
@@ -31,9 +31,6 @@ export class MascotasService {
     let newMascota = {
       "id": mascota.id,
       "nombre": mascota.nombre,
-      "diagnostico": mascota.diagnostico,
-      "vacunas": mascota.vacunas,
-      "tratamiento": mascota.tratamiento,
       "turno": mascota.turno,
       "duenoId": mascota.duenoId
     }

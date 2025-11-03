@@ -1,0 +1,82 @@
+Prueba duenos
+POST http://localhost:3000/duenos/registrar
+
+{
+      "id": 2,
+      "nombre": "pocho",
+      "numero_telefono": 155466,
+      "direccion": "25 de mayo 125",
+      "deuda": 80
+}   
+
+GET http://localhost:3000/duenos
+GET http://localhost:3000/duenos **Por ID**
+DELETE http://localhost:3000/duenos/2
+PUT http://localhost:3000/duenos/2
+{
+      "id": 23,
+      "nombre": "pochoooo",
+      "numero_telefono": 155466,
+      "direccion": "25 de mayo 125",
+      "deuda": 80
+}   
+
+Prueba dvt
+POST http://localhost:3000/dvt/registrar
+{
+    "duenoId": 23,
+    "diagnostico": "mimos",
+    "vacuna": "ninguna",
+    "tratamiento": "cuidado intensivo",
+    "fecha": "2025-11-11"
+}
+GET http://localhost:3000/dvt
+GET http://localhost:3000/dvt/historial/d1 **Obtener hisotrial**
+DELETE http://localhost:3000/dvt/23
+PUT
+{
+    "duenoId": "2",
+    "diagnostico": "mas mimos",
+    "vacuna": "--",
+    "tratamiento": "descansar",
+    "fecha": "2025-12-11"
+}
+
+Prueba mascotas
+POST http://localhost:3000/mascotas/registrar
+{
+      "id": mascota.id,
+      "nombre": mascota.nombre,
+      "turno": mascota.turno,
+      "duenoId": mascota.duenoId
+    }
+GET http://localhost:3000/mascotas
+GET http://localhost:3000/mascotas/56 **Por id**
+DELETE http://localhost:3000/mascotas/56
+PUT http://localhost:3000/mascotas/56
+{
+      "id": 566,
+      "nombre": "momorra morgana",
+      "turno": "2025-12-11",
+      "duenoId": "d1"
+}
+
+Prueba turnos
+POST http://localhost:3000/turnos/registrar
+{
+    "duenoId": "545", 
+    "fecha": "2025-08-11",
+    "situacion": "tratamiendo00000",
+    "id": "545"
+}
+GET http://localhost:3000/turnos
+GET http://localhost:3000/turnos/545 **Por id**
+GET DATE http://localhost:3000/turnos/proximos
+DELETE http://localhost:3000/turnos/545
+PUT http://localhost:3000/turnos/545
+{
+    "duenoId": "545", 
+    "fecha": "2025-12-11",
+    "situacion": "impecable",
+    "id": "54566"
+}
